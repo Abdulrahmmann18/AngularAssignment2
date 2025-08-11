@@ -1,0 +1,47 @@
+<div class="text-center">
+    <div class="bg-title">
+        <p class="border-bottom border-black pb-2">Hello from Team Component</p>
+    </div>
+
+    <div class="container-fluid">
+        <h4>
+            Hi I'm the Team Parent Component <i class="fa-solid fa-hand"></i>
+            and I Have A Child Called Supervisor 5aaafoooo Minooooooooo <i class="fa-solid fa-ghost"></i>
+        </h4>
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. In sed eveniet cupiditate, expedita, quas neque
+            autem
+            iste suscipit eligendi illo delectus odit officia aut tempore quam veniam nihil at cumque similique porro
+            accusamus doloremque inventore unde! Minus aperiam maiores, praesentium consequuntur officiis cum sapiente
+            ipsum
+            expedita laboriosam qui. Eius laboriosam delectus eligendi sunt sint animi minus voluptates error, illum
+            nesciunt in tenetur? Ipsam, delectus modi ea adipisci nisi vitae a, eius ratione possimus recusandae
+            inventore
+            fuga ipsum atque repellat at repudiandae doloremque eum? Labore dolores quidem minus illum in consequatur
+            fugit,
+            facere tempora enim dolore saepe suscipit sequi, nihil a!
+        </p>
+        <div [class.d-none]="sectionHidden" class="variable-div w-50 mx-auto">
+            <img src="./images/23.jpg" class="w-25 mx-auto" alt="pc">
+            <p>
+                quaerat temporibus harum hic! Officiis, natus? Cupiditate ducimus esse velit consectetur sapiente non
+                veritatis quidem error, atque architecto fuga delectus voluptatem iste aliquid culpa minima magni
+                voluptas dolorem vero eius ullam earum pariatur. Unde cupiditate quaerat, iure recusandae adipisci
+                ipsam, numquam aut consequuntur provident sint velit minus iste, repellat delectus impedit et reiciendis
+                tempore iusto voluptatem rerum. Sapiente quasi alias modi impedit. In, fugit. Assumenda, unde totam
+                aliquid hic, id sint dolor mollitia reprehenderit quod omnis repellendus consequatur deserunt itaque,
+                commodi fuga dolorum. Ea deleniti ab corporis. Ullam tempora odio atque blanditiis reprehenderit ipsam
+                non quos numquam corporis impedit ea consectetur nam, suscipit esse
+            </p>
+        </div>
+
+        <div class="w-50 mx-auto">
+            <app-team-supervisor (activateFlag)="hideSection($event)"></app-team-supervisor>
+        </div>
+    </div>
+
+    <div class="bg-title">
+        <p class="border-top border-black pt-2">2 days ago</p>
+    </div>
+</div>
